@@ -1,0 +1,25 @@
+element,length_m,width_m,depth_m,unit_rate
+Element 1,5,6,1,197
+Element 2,2,5,2,272
+Element 3,7,6,1,127
+Element 4,6,2,3,232
+Element 5,4,6,1,224
+Element 1,8,5,3,218
+Element 2,5,4,3,496
+Element 3,2,4,3,308
+Element 4,3,2,3,275
+Element 5,8,5,2,376
+Element 1,2,2,2,134
+Element 2,8,4,1,182
+Element 3,4,2,3,230
+Element 4,2,5,2,321
+Element 5,8,3,3,371
+Element 1,7,3,3,175
+Element 2,7,6,3,324
+Element 3,2,6,2,192
+Element 4,3,5,2,406
+Element 5,3,4,1,457
+Element 1,6,5,3,275
+Element 2,7,6,1,215
+Element 3,4,2,2,434
+Element 4,7,5,1,260
